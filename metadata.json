@@ -1,0 +1,7 @@
+{
+  "name": "School OS – Powered by Gemini 3",
+  "description": "An AI-powered educational assistant for students helping with homework, study planning, and environment optimization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
